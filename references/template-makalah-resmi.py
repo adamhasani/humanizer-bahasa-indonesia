@@ -71,6 +71,8 @@ def render(md_path, out_path, authors, meta):
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     set_font(p.add_run(f"{meta['prodi']}\n{meta['univ']}\n{meta['tahun']}"), 12, True)
     page_break(doc)
+    add_toc_placeholder(doc)   # daftar isi dot-leader (update F9 di Word)
+    page_break(doc)
 
     # ---- parse markdown body ----
     lines = open(md_path, encoding='utf-8').read().splitlines()
