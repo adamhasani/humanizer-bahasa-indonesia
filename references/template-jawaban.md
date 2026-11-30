@@ -362,3 +362,100 @@ Aturan gaya: serif 12pt, spasi 1,5, justify + indentasi (dijamin
 oleh render_pdf.py); heading BAB kapital; sub-bab 1.1 bernomor;
 gaya bahasa mengikuti persona + aturan T13.
 
+---
+
+## T15. Tugas Mandiri / Latihan Mandiri (TEMPLATE BAKU — acuan folder Drive "Latihan Mandiri Bab 6-7")
+
+Template ini adalah standar WAJIB untuk semua tugas berlabel Tugas Mandiri /
+Latihan Mandiri. Acuan visualnya adalah dua PDF contoh yang sudah diterima:
+`Latihan_Algo_Bab6-7.pdf` (17 halaman) dan `Latihan_SD_Bab6-7.pdf`
+(34 halaman), folder Drive `1HYGamRwmpG8niG6YmpAGJidqo2ESNext`
+(ditetapkan user 30 Nov 2026: "semua AI harus begini").
+AI mana pun yang memakai skill ini WAJIB mengikuti template ini persis,
+bukan mengarang format sendiri.
+
+### Format fisik (tidak boleh diubah)
+- Kertas A4. Margin: kiri 4 cm, atas 3 cm, kanan 3 cm, bawah 3 cm.
+- Font: **Times New Roman untuk SEMUA teks** — isi, judul, heading bab,
+  heading soal, tabel, keterangan gambar, nomor halaman, daftar pustaka.
+  DILARANG font sans (Calibri, Arial, Noto Sans, dsb) di bagian mana pun,
+  termasuk heading. Ukuran: isi 12 pt; judul sampul 16 pt tebal;
+  subjudul bab di sampul 14 pt tebal; heading bab/bagian 14–16 pt tebal;
+  heading "Soal" 14 pt tebal; isi tabel 11–12 pt.
+  (Catatan: PDF contoh ter-render memakai Liberation Serif, tiruan metrik
+  Times New Roman, dan heading-nya sempat tersubstitusi sans oleh
+  LibreOffice. Itu cacat render, BUKAN standar. Standarnya Times New Roman
+  asli di semua teks; bila membuat DOCX, set font per-run, bukan hanya style.)
+- Spasi baris 1,5. Perataan kanan-kiri (justify). Nomor halaman Arab di
+  TENGAH BAWAH, berurutan mulai dari sampul (= 1), seperti PDF contoh.
+
+### Struktur (urutan persis)
+1. **Sampul (halaman 1, semua terpusat/center):**
+   - `LATIHAN MANDIRI` (kapital, tebal) — atau `TUGAS MANDIRI` sesuai label soal
+   - Nama mata kuliah (tebal)
+   - `Bab X dan Bab Y` / judul materi (tebal)
+   - Logo kampus di tengah
+   - `Disusun oleh:` lalu nama + (NIM) satu orang per baris, urut NIM
+   - Program Studi S1 Sains Data
+   - Fakultas Sains dan Teknologi
+   - Nama universitas (tebal)
+   - Tahun
+   TANPA tanggal lain, TANPA nama dosen kecuali diminta soal, TANPA hiasan.
+2. **Isi — langsung masuk soal, TANPA Kata Pengantar, TANPA Daftar Isi,
+   TANPA BAB I Pendahuluan ala makalah.** Per bab/materi:
+   - Heading bab: `Bab 6: <judul bab>` (atau pengelompokan A/B bila soal
+     memang memakai format itu)
+   - `A. Pemahaman Konsep` lalu `B. Pemrograman` (sesuaikan label soal)
+   - Per soal: heading `Soal N` / `Soal N: <judul singkat>` (tebal), lalu
+     jawaban langsung. Soal TIDAK ditulis ulang penuh kecuali diminta.
+   - Jawaban konsep: uraian padat, rumus/angka diturunkan langkahnya,
+     contoh konkret, kasus batas disebut bila ada.
+   - Jawaban pemrograman: penjelasan cara kerja singkat, kode lengkap
+     dirujuk nama berkasnya, lalu `Output:` berisi hasil eksekusi ASLI
+     (tangkapan layar/blok output), lalu analisis 1 paragraf: kenapa
+     hasilnya begitu dan apakah sesuai teori/buku. Angka dan output
+     DILARANG dikarang; wajib dari eksekusi nyata.
+   - Tabel bila data memang tabular: header tebal dengan latar abu-abu
+     muda, garis batas penuh, isi Times New Roman.
+3. **Daftar Periksa (penutup wajib):** tabel `Soal | Status verifikasi |
+   Catatan verifikasi` untuk SEMUA soal, status jujur (dijalankan /
+   dicek konsep / belum).
+4. **Catatan akhir:** daftar bernomor berisi hal yang masih meragukan,
+   sumber data contoh (dari buku vs dibuat sendiri), dan keputusan
+   kasus seri/batas. Jujur, jangan ditutup-tutupi.
+5. **Daftar Pustaka — WAJIB bila ada sitasi di isi**, format APA (di bawah).
+   PDF contoh tidak memuatnya karena sumbernya hanya eBook mata kuliah;
+   itu bukan alasan menghapus daftar pustaka bila memakai sumber luar.
+
+### Gaya sitasi APA (APA Publication Manual, edisi ke-7) — WAJIB
+- Sitasi dalam teks: `(NamaBelakang, tahun)` di akhir kalimat, atau
+  `NamaBelakang (tahun)` bila nama jadi subjek kalimat.
+  2 penulis: `(A & B, tahun)` dalam kurung, "dan" di luar kurung.
+  3 penulis atau lebih: `(NamaPertama et al., tahun)` sejak sitasi pertama.
+  Kutipan langsung: tambah nomor halaman, `(Nama, tahun, hlm. 45)`,
+  dan kutipan >40 kata dibuat blok menjorok 1,27 cm tanpa tanda petik.
+- Daftar Pustaka: judul `Daftar Pustaka` terpusat dan tebal; entri urut
+  ABJAD nama belakang penulis pertama; *hanging indent* 1,27 cm
+  (baris pertama rata kiri, baris berikutnya menjorok).
+  - Buku: NamaBelakang, I. I. (Tahun). *Judul buku: Subjudul* (sentence
+    case, miring). Penerbit.
+  - Jurnal: NamaBelakang, I. I. (Tahun). Judul artikel (sentence case).
+    *Nama Jurnal, volume*(nomor), halaman–halaman. https://doi.org/xxxx
+  - Web: NamaBelakang, I. I. (Tahun, Tanggal Bulan). *Judul halaman*.
+    Nama Situs. URL — tanpa titik di akhir URL/DOI.
+  - Judul artikel/buku: hanya kata pertama, kata pertama sesudah titik
+    dua, dan nama diri yang kapital (sentence case). Nama jurnal dan
+    judul buku/jurnal DIMIRINGKAN; nomor volume miring, nomor terbitan tidak.
+- Tabel/gambar gaya APA: nomor tebal di atas (`Tabel 1`), judul miring
+  di baris berikutnya, catatan di bawah tabel diawali *Catatan.*
+- Semua sitasi di teks WAJIB muncul di Daftar Pustaka dan sebaliknya.
+  Setiap rujukan WAJIB diverifikasi nyata (scripts/openalex.py);
+  rujukan karangan = pelanggaran terberat template ini.
+
+### Larangan khusus T15
+- Mengganti sampul dengan header ringkas / halaman judul ala blog.
+- Menambah Kata Pengantar, Daftar Isi, Abstrak, atau BAB Pendahuluan
+  yang tidak diminta soal.
+- Font campuran, heading sans, spasi 1,0/2,0, atau margin bawaan Word.
+- Output program hasil karangan, daftar periksa yang mengklaim "lolos"
+  untuk soal yang belum benar-benar dijalankan.

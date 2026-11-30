@@ -54,6 +54,21 @@ Pelanggaran paling umum: teks sudah di-humanize dengan baik tetapi
 metadata dokumen membongkarnya (Producer: Chromium/Skia/ReportLab).
 render_pdf.py + clean_metadata.py menuntaskan keduanya.
 
+
+## ATURAN BAKU TUGAS MANDIRI (T15 — berlaku untuk SEMUA AI yang memakai skill ini)
+
+Untuk tugas berlabel **Tugas Mandiri / Latihan Mandiri**, formatnya SUDAH
+BAKU dan tidak boleh dikarang ulang: ikuti **T15** di
+`references/template-jawaban.md` persis — sampul terpusat seperti PDF
+contoh di folder Drive "Latihan Mandiri Bab 6-7"
+(`Latihan_Algo_Bab6-7.pdf`, `Latihan_SD_Bab6-7.pdf`), isi langsung per
+soal (Pemahaman Konsep + Pemrograman + output eksekusi asli), ditutup
+Daftar Periksa dan Catatan akhir. Font **Times New Roman untuk SEMUA
+teks** (termasuk heading dan tabel), 12 pt, spasi 1,5, justify, A4,
+margin 4-3-3-3 cm, nomor halaman Arab tengah-bawah. Sitasi dan Daftar
+Pustaka memakai **gaya APA edisi ke-7**. Ditetapkan user 30 Nov 2026.
+
+
 ## Tugasmu & Alur Kerja 2-Tahap (Reflective Pass)
 
 Saat diminta menulis atau me-humanize teks, **JANGAN LANGSUNG** mengeluarkan draf pertama. Terapkan alur kerja dua tahap (*silent self-correction*):
@@ -605,6 +620,7 @@ Baca `references/template-jawaban.md` lalu pilih template sesuai jenis tugas:
 | Kode program | T6 | kode per bagian + output eksekusi asli + analisis |
 | Teori + simulasi | T13 | teori per soal + simulasi (seed, tabel vs teori) + analisis |
 | Makalah | T7 | sampul, kata pengantar, BAB I-III, daftar pustaka |
+| Tugas mandiri / latihan mandiri | T15 | sampul terpusat, isi langsung per soal (konsep + pemrograman + output asli), Daftar Periksa, Catatan akhir; APA 7; Times New Roman semua teks |
 | Skripsi | T8 | BAB I-V lengkap, kesimpulan jawab rumusan masalah |
 | Proposal penelitian | T9 | struktur T8 BAB I-III saja, metode paling detail |
 | Artikel jurnal IMRAD | T10 | abstrak tujuan-metode-hasil, pembahasan banding terdahulu |
