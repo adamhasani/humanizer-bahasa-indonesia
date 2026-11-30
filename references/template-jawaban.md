@@ -395,6 +395,13 @@ bukan mengarang format sendiri.
    - Nama mata kuliah (tebal)
    - `Bab X dan Bab Y` / judul materi (tebal)
    - Logo kampus di tengah
+   - Logo dan identitas kampus TIDAK PERNAH dibenamkan ke template.
+     Logo = kotak placeholder "[TEMPEL DI SINI: logo kampusmu]";
+     prodi/fakultas/universitas = placeholder yang diisi kampus
+     pengguna masing-masing. Logo Universitas Harkat Negeri dan
+     identitas Sains Data Harkat Negeri HANYA untuk dokumen pribadi
+     Adam Hasani, DILARANG ikut terbawa ke template yang dibagikan
+     ke orang lain (ditetapkan user 30 Nov 2026).
    - `Disusun oleh:` lalu nama + (NIM) satu orang per baris, urut NIM
    - Program Studi S1 Sains Data
    - Fakultas Sains dan Teknologi
